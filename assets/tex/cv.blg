@@ -1,32 +1,32 @@
 [0] Config.pm:329> INFO - This is Biber 2.22
 [0] Config.pm:332> INFO - Logfile is 'cv.blg'
-[51] biber:342> INFO - === Thu Dec 17, 2026, 12:50:18
-[64] Biber.pm:421> INFO - Reading 'cv.bcf'
-[112] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[112] Biber.pm:999> INFO - Using all citekeys in bib section 1
-[112] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[112] Biber.pm:999> INFO - Using all citekeys in bib section 2
-[112] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[130] Biber.pm:4487> INFO - Processing section 1
-[138] Biber.pm:4680> INFO - Looking for bibtex file '../../_bibliography/papers.bib' for section 1
-[139] bibtex.pm:1713> INFO - LaTeX decoding ...
-[144] bibtex.pm:1519> INFO - Found BibTeX data source '../../_bibliography/papers.bib'
-[234] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[234] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[234] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
-[235] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[241] Biber.pm:4487> INFO - Processing section 2
-[241] Biber.pm:4680> INFO - Looking for bibtex file '../../_bibliography/posters.bib' for section 2
-[242] bibtex.pm:1713> INFO - LaTeX decoding ...
-[243] bibtex.pm:1519> INFO - Found BibTeX data source '../../_bibliography/posters.bib'
-[254] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[254] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[254] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
-[254] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[255] bbl.pm:676> INFO - Writing 'cv.bbl' with encoding 'UTF-8'
-[259] bbl.pm:779> INFO - Output to cv.bbl
-[259] Biber.pm:132> WARN - legacy month field 'Oct' in entry 'o4-breaking-bubble' is not an integer - this will probably not sort properly.
-[259] Biber.pm:132> WARN - legacy month field 'Jul' in entry 'smoothness_paper' is not an integer - this will probably not sort properly.
-[259] Biber.pm:132> WARN - BibTeX subsystem: /tmp/biber_tmp_Y8Ju/4cba211c7098ce6d56874590d4a06a86_8002.utf8, line 3, warning: 6 characters of junk seen at toplevel
-[259] Biber.pm:132> WARN - legacy year field 'May 19, 2026' in entry 'smoothness_conference' is not an integer - this will probably not sort properly.
-[259] Biber.pm:134> INFO - WARNINGS: 4
+[64] biber:342> INFO - === Thu Dec 17, 2026, 13:01:34
+[78] Biber.pm:421> INFO - Reading 'cv.bcf'
+[135] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[135] Biber.pm:999> INFO - Using all citekeys in bib section 1
+[135] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[136] Biber.pm:999> INFO - Using all citekeys in bib section 2
+[136] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[156] Biber.pm:4487> INFO - Processing section 1
+[164] Biber.pm:4680> INFO - Looking for bibtex file '../../_bibliography/papers.bib' for section 1
+[165] bibtex.pm:1713> INFO - LaTeX decoding ...
+[171] bibtex.pm:1519> INFO - Found BibTeX data source '../../_bibliography/papers.bib'
+[289] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[289] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[289] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[289] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[296] Biber.pm:4487> INFO - Processing section 2
+[296] Biber.pm:4680> INFO - Looking for bibtex file '../../_bibliography/posters.bib' for section 2
+[297] bibtex.pm:1713> INFO - LaTeX decoding ...
+[298] bibtex.pm:1519> INFO - Found BibTeX data source '../../_bibliography/posters.bib'
+[310] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[310] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[310] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[310] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[311] bbl.pm:676> INFO - Writing 'cv.bbl' with encoding 'UTF-8'
+[316] bbl.pm:779> INFO - Output to cv.bbl
+[316] Biber.pm:132> WARN - legacy month field 'Jul' in entry 'smoothness_paper' is not an integer - this will probably not sort properly.
+[316] Biber.pm:132> WARN - legacy month field 'Oct' in entry 'o4-breaking-bubble' is not an integer - this will probably not sort properly.
+[316] Biber.pm:132> WARN - BibTeX subsystem: /tmp/biber_tmp_Bbw1/4cba211c7098ce6d56874590d4a06a86_8004.utf8, line 3, warning: 6 characters of junk seen at toplevel
+[316] Biber.pm:132> WARN - legacy year field 'May 19, 2026' in entry 'smoothness_conference' is not an integer - this will probably not sort properly.
+[316] Biber.pm:134> INFO - WARNINGS: 4
