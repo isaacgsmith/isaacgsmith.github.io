@@ -1,9 +1,9 @@
 % biblatex-publist auxiliary file: count of items for reverse numbering and stats
-\csedef {bpl@itemnumber:2025ApJ...990...41S}{1}\csedef {bpl@itemsec:2025ApJ...990...41S}{1}
-\csedef {bpl@itemnumber:Smith_ftimsrg_2025}{2}\csedef {bpl@itemsec:Smith_ftimsrg_2025}{1}
-\csedef {bpl@itemnumber:Blondin_2022}{3}\csedef {bpl@itemsec:Blondin_2022}{1}
-\csdef {bpl@items}{3}\csdef {bpl@secitems:1}{3}
-\csedef {bpl@itemnumber:imsrg}{1}\csedef {bpl@itemsec:imsrg}{2}
-\csedef {bpl@itemnumber:stardis}{2}\csedef {bpl@itemsec:stardis}{2}
-\csedef {bpl@itemnumber:documentation}{3}\csedef {bpl@itemsec:documentation}{2}
-\csdef {bpl@items}{6}\csdef {bpl@secitems:2}{3}
+\csedef {bpl@itemnumber:o4-breaking-bubble}{1}\csedef {bpl@itemsec:o4-breaking-bubble}{1}
+\csedef {bpl@itemnumber:smoothness_paper}{2}\csedef {bpl@itemsec:smoothness_paper}{1}
+\csedef {bpl@itemnumber:stardis_paper}{3}\csedef {bpl@itemsec:stardis_paper}{1}
+\csedef {bpl@itemnumber:ft-imsrg}{4}\csedef {bpl@itemsec:ft-imsrg}{1}
+\csedef {bpl@itemnumber:standart}{5}\csedef {bpl@itemsec:standart}{1}
+\csdef {bpl@items}{5}\csdef {bpl@secitems:1}{5}
+\csedef {bpl@itemnumber:smoothness_conference}{1}\csedef {bpl@itemsec:smoothness_conference}{2}
+\csdef {bpl@items}{6}\csdef {bpl@secitems:2}{1}
