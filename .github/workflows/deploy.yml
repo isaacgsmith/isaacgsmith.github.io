@@ -62,7 +62,7 @@ jobs:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
       - name: Build CV
-        uses: dante-ev/latex-action@latest
+        uses: dante-ev/latex-action@2025-A
         with:
           root_file: cv
           working_directory: ./assets/tex/
