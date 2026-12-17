@@ -75,7 +75,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: cv
-          path: assets/tex/cv.pdf
+          path: assets/pdf/cv.pdf
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
