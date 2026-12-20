@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.12.17)  17 DEC 2026 13:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.12.20)  20 DEC 2026 10:42
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -809,7 +809,7 @@ Package biblatex Info: Reference section=2 on input line 240.
 Package biblatex Info: Setting label 'refsection:2' on input line 240.
 Package biblatex Info: Reference section=0 on input line 243.
 
-Underfull \hbox (badness 10000) in alignment at lines 287--287
+Underfull \hbox (badness 10000) in alignment at lines 291--291
 [][]
  []
 
@@ -819,7 +819,7 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `cv.out' has not changed.
-(rerunfilecheck)             Checksum: FBB6471CED4B8D3B4BDCBA1A4C79B926;806.
+(rerunfilecheck)             Checksum: 975CDF0A5CAD58B5F81BE136A7E1511C;809.
 Package logreq Info: Writing requests to 'cv.run.xml'.
 \openout1 = `cv.run.xml'.
 
@@ -827,7 +827,7 @@ Package logreq Info: Writing requests to 'cv.run.xml'.
 Here is how much of TeX's memory you used:
  21835 strings out of 466968
  401543 string characters out of 5406170
- 1291150 words of memory out of 5000000
+ 1291148 words of memory out of 5000000
  51060 multiletter control sequences out of 15000+600000
  634446 words of font info for 60 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -842,7 +842,7 @@ fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></usr/share/texl
 ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on cv.pdf (2 pages, 167388 bytes).
+Output written on cv.pdf (2 pages, 167818 bytes).
 PDF statistics:
  135 PDF objects out of 1000 (max. 8388607)
  102 compressed objects within 2 object streams
