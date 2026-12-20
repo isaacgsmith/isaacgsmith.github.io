@@ -5,5 +5,3 @@
 \csedef {bpl@itemnumber:ft-imsrg}{4}\csedef {bpl@itemsec:ft-imsrg}{1}
 \csedef {bpl@itemnumber:standart}{5}\csedef {bpl@itemsec:standart}{1}
 \csdef {bpl@items}{5}\csdef {bpl@secitems:1}{5}
-\csedef {bpl@itemnumber:smoothness_conference}{1}\csedef {bpl@itemsec:smoothness_conference}{2}
-\csdef {bpl@items}{6}\csdef {bpl@secitems:2}{1}

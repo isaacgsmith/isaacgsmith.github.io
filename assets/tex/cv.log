@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.12.20)  20 DEC 2026 10:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.12.20)  20 DEC 2026 19:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -803,13 +803,8 @@ onts/enc/dvips/fontawesome5/fa5free1.enc}{/usr/share/texlive/texmf-dist/fonts/e
 nc/dvips/fontawesome5/fa5brands1.enc}{/usr/share/texlive/texmf-dist/fonts/enc/d
 vips/fontawesome5/fa5free2.enc}]
 Package biblatex Info: Reference section=0 on input line 233.
-\blx@maxsegment@2=\count468
-\blx@sectionciteorder@2=\count469
-Package biblatex Info: Reference section=2 on input line 240.
-Package biblatex Info: Setting label 'refsection:2' on input line 240.
-Package biblatex Info: Reference section=0 on input line 243.
 
-Underfull \hbox (badness 10000) in alignment at lines 291--291
+Underfull \hbox (badness 10000) in alignment at lines 293--293
 [][]
  []
 
@@ -825,10 +820,10 @@ Package logreq Info: Writing requests to 'cv.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 21835 strings out of 466968
- 401543 string characters out of 5406170
- 1291148 words of memory out of 5000000
- 51060 multiletter control sequences out of 15000+600000
+ 21812 strings out of 466968
+ 400876 string characters out of 5406170
+ 1290992 words of memory out of 5000000
+ 51036 multiletter control sequences out of 15000+600000
  634446 words of font info for 60 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  62i,10n,84p,1195b,2471s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -842,10 +837,10 @@ fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></usr/share/texl
 ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on cv.pdf (2 pages, 167818 bytes).
+Output written on cv.pdf (2 pages, 166087 bytes).
 PDF statistics:
- 135 PDF objects out of 1000 (max. 8388607)
- 102 compressed objects within 2 object streams
- 16 named destinations out of 1000 (max. 500000)
+ 136 PDF objects out of 1000 (max. 8388607)
+ 103 compressed objects within 2 object streams
+ 17 named destinations out of 1000 (max. 500000)
  57 words of extra memory for PDF output out of 10000 (max. 10000000)
 

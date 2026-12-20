@@ -494,51 +494,5 @@
     \endentry
   \enddatalist
 \endrefsection
-
-\refsection{2}
-  \datalist[entry]{none/global//global/global/global}
-    \entry{smoothness_conference}{inproceedings}{}{}
-      \name{author}{1}{}{%
-        {{hash=7e3d3bf557f8baeb8ec9688fea703246}{%
-           family={Smith},
-           familyi={S\bibinitperiod},
-           given={Isaac\bibnamedelima G.},
-           giveni={I\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
-      }
-      \name{shortauthor}{1}{}{%
-        {{hash=b59c67bf196a4758191e42f76670ceba}{%
-           family={1111},
-           familyi={1\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Budapest, Hungrary}%
-      }
-      \strng{namehash}{b59c67bf196a4758191e42f76670ceba}
-      \strng{fullhash}{7e3d3bf557f8baeb8ec9688fea703246}
-      \strng{fullhashraw}{7e3d3bf557f8baeb8ec9688fea703246}
-      \strng{bibnamehash}{b59c67bf196a4758191e42f76670ceba}
-      \strng{authorbibnamehash}{7e3d3bf557f8baeb8ec9688fea703246}
-      \strng{authornamehash}{7e3d3bf557f8baeb8ec9688fea703246}
-      \strng{authorfullhash}{7e3d3bf557f8baeb8ec9688fea703246}
-      \strng{authorfullhashraw}{7e3d3bf557f8baeb8ec9688fea703246}
-      \strng{shortauthorbibnamehash}{b59c67bf196a4758191e42f76670ceba}
-      \strng{shortauthornamehash}{b59c67bf196a4758191e42f76670ceba}
-      \strng{shortauthorfullhash}{b59c67bf196a4758191e42f76670ceba}
-      \strng{shortauthorfullhashraw}{b59c67bf196a4758191e42f76670ceba}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{shortauthor}
-      \field{labeltitlesource}{title}
-      \field{booktitle}{18th Workshop on Particle Correlations and Femtoscopy}
-      \field{sortyear}{May 19, 2026}
-      \field{title}{Corrections to the Smoothness and On-Shell Approximations}
-      \field{year}{May 19, 2026}
-      \true{nocite}
-      \annotation{item}{author}{default}{1}{}{0}{highlight}
-    \endentry
-  \enddatalist
-\endrefsection
 \endinput
 
